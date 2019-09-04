@@ -1,0 +1,79 @@
+The Ajax-Endpoint is the endpoint that the Editor uses to load and save data from the server. Instead of providing different endpoints the H5P-Team used one endpoint which can be configured via the `ajaxPath`-field in the [Editor-Integration-Object](https://github.com/Lumieducation/H5P-Editor-Nodejs-library/blob/master/src/default_editor_integration.json)
+
+As far as my research goes, it works like this:
+
+` GET or POST /ajaxPath?action= `
+
+
+### 1. Get Content-Type-Cache
+
+See #5 
+
+Method:
+` GET /ajaxPath?action=content-type-cache ` 
+
+Response: 
+```ts 
+{
+"outdated": boolean,
+"libraries": Array<Library>
+}
+```
+[Example](https://github.com/Lumieducation/H5P-Editor-Nodejs-library/blob/master/src/content_type_cache.json)
+
+### 2. Get Libraries
+
+See #6 
+
+Method: 
+`GET /ajaxPath?action=libraries?machineName=<machine_name>&majorVersion=<major_version>&minorVersion=<minor_version>`
+
+Response: 
+```ts
+{
+"semantics": LibrarySemantics,
+"language": LibraryLanguage,
+"javascript": Array<JSDependency>,
+"css": Array<CSSDependency>,
+"translation": LibraryTranslation
+}
+```
+### 3. Post Libraries
+
+See #7 
+
+Method:
+`POST /ajaxPath?action=libraries`
+
+Body:
+
+```ts
+Array<LibraryName>
+```
+
+Example:
+`["H5P.AdvancedText 1.1", "H5P.AppearIn 1.0"]`
+
+Response:
+```ts
+Array<Library>
+```
+
+### 4. Post files
+
+See #8 
+
+Method:
+` POST /ajaxPath?action=files`
+
+Body: file
+
+Response: 
+```ts
+{
+mime: MimeType,
+path: Path
+}
+```
+
+I hope this makes it a little bit clearer and helps you understand how the H5P-Editor works. There might be other mechanisms that I am not aware of, so please feel free to contribute and share your knowledge about the H5P-Structure.
