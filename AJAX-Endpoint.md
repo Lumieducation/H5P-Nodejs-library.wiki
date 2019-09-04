@@ -17,7 +17,10 @@ Response:
 "libraries": Array<Library>
 }
 ```
-[Example](https://github.com/Lumieducation/H5P-Editor-Nodejs-library/blob/master/src/content_type_cache.json)
+
+See [[Communication with the H5P Hub]] for details on how to construct the content type cache (which confusingly is actually a "view" of the user on the usable libraries).
+
+[Example of a response](https://github.com/Lumieducation/H5P-Editor-Nodejs-library/blob/ba394e6172a44a52f4e01faa69743ab60d6756e1/src/content_type_cache.json)
 
 ### 2. Get Libraries
 
