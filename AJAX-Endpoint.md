@@ -7,8 +7,6 @@ As far as my research goes, it works like this:
 
 ### 1. Get Content-Type-Cache
 
-See #5 
-
 Method:
 ` GET /ajaxPath?action=content-type-cache ` 
 
@@ -22,8 +20,6 @@ Response:
 [Example](https://github.com/Lumieducation/H5P-Editor-Nodejs-library/blob/master/src/content_type_cache.json)
 
 ### 2. Get Libraries
-
-See #6 
 
 Method: 
 `GET /ajaxPath?action=libraries?machineName=<machine_name>&majorVersion=<major_version>&minorVersion=<minor_version>`
@@ -39,8 +35,6 @@ Response:
 }
 ```
 ### 3. Post Libraries
-
-See #7 
 
 Method:
 `POST /ajaxPath?action=libraries`
@@ -60,8 +54,6 @@ Array<Library>
 ```
 
 ### 4. Post files
-
-See #8 
 
 Method:
 ` POST /ajaxPath?action=files`
