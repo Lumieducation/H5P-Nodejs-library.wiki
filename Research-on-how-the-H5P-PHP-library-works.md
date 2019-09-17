@@ -3,3 +3,5 @@
 [[Saving content]]
 
 [[AJAX Endpoint]]
+
+[[Things the PHP library does]]
