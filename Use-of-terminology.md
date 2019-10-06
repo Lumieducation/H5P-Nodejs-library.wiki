@@ -7,7 +7,7 @@ This is a collection of terms to keep naming consistent and understandable:
 | library metadata       | library.json                                                                            | ?                  |
 | (library) semantics    | semantics.json                                                                          | semantics          |
 | (library) machine name | H5P.Library1                                                                            | machine name       |
-| ?? library id name (not sure how to name it)    | H5P.Library1-1.0                                                                        | ?                  |
+| uber name    | H5P.Library1-1.0                                                                        | uber name                  |
 | Library                | a library object                                                                        | ?                  |
 | HubLibraryInfo         | the information received about a library from the hub                                   | ?                  |
 | ?? ILibraryName (not sure)     | = complex representation of library id name, e.g. in preloadedDependencies                                             | ?                  |
