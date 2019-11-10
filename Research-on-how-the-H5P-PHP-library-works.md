@@ -2,6 +2,8 @@
 
 [[Saving content]]
 
+[[Copy & Paste]]
+
 [[Generating a content id]]
 
 [[AJAX Endpoint]]
