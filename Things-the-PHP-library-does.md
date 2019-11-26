@@ -1,5 +1,5 @@
 So far, it looks like the H5P (Editor) Server does the following things:
-(boxes indicate what currently support)
+(boxes indicate what we currently support)
 
 - [X] stores and serves libraries / content types (actual persistence is done in the plugin)
 - [X] stores and serves content (actual persistence is done in the plugin)
