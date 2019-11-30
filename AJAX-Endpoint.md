@@ -71,4 +71,31 @@ path: Path
 }
 ```
 
+### 5. Filter
+
+Method:
+` POST /????`
+
+Body (form data): 
+```ts
+libraryParameters = {
+  library: string, // machine name with whitespace
+  params: any, // content paramteres
+  metadata: { // = subset of IContentMetadata
+    title: string,
+    license: string
+  }
+}
+```
+
+Response: 
+```ts
+{
+  data: {
+    // ... the filtered data from the request (same basic structure)
+  },
+  success: boolean
+}
+```
+
 I hope this makes it a little bit clearer and helps you understand how the H5P-Editor works. There might be other mechanisms that I am not aware of, so please feel free to contribute and share your knowledge about the H5P-Structure.
