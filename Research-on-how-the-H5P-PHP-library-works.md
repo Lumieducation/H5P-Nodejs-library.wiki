@@ -9,3 +9,5 @@
 [[AJAX Endpoint]]
 
 [[Things the PHP library does]]
+
+[[Filtering parameters]]
