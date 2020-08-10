@@ -3,7 +3,7 @@ So far, it looks like the H5P (Editor) Server does the following things:
 
 - [X] stores and serves libraries / content types (actual persistence is done in the plugin)
 - [X] stores and serves content (actual persistence is done in the plugin)
-    - [ ] (**mostly supported**) CRUD operations on contents (=content.json and parts of h5p.json)
+    - [x] CRUD operations on contents (=content.json and parts of h5p.json)
     - [X] manages file uploads (= images, video etc.)
 - [ ]  store user state (for continuing later)
 - [X]  AJAX endpoint for the editor (see [[AJAX Endpoint]])
@@ -20,6 +20,6 @@ So far, it looks like the H5P (Editor) Server does the following things:
 - [X]  allows downloading h5p packages ("exporting" content)
 - [ ]  provide embed option for content (as div and as iframe)
 - [X]  support copy & paste in the editor
-- [ ]  admin site / functionality (settings? +library management (what libraries of which version are installed & used how often; add libraries manually, update content of a specific library version))
+- [X]  admin site / functionality (settings? +library management (what libraries of which version are installed & used how often; add libraries manually, update content of a specific library version))
 - [ ] (**partly supported**) check permissions of users (install libraries, download h5p package, embed h5p package, create restricted, update libraries, install recommended, copy h5p?)
 - [ ]  cache assets (aggregates all css and js files into two big files to decrease http requests; done in h5p-php-library:h5p-default-storage.class.php->cacheAssets(...))
